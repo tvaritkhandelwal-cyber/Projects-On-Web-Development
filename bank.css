@@ -1,0 +1,37 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#app-title{
+    text-transform: uppercase;
+}
+#balence-label, #amount-label{
+    text-decoration: underline;
+}
+#app{
+    background-color: linen;
+    width: 500px;
+    margin: 40px auto;
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+.action{
+    padding:5px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.credit{
+    background-color: darkgreen;
+}
+.debit{
+    background-color: darkred;
+}
+#note{
+    text-decoration: line-through;
+    font-size: 12px;
+    color: grey;
+}
